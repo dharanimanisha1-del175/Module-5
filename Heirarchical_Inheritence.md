@@ -120,5 +120,5 @@ Age: 35
 Patient ID: PAT205
 Disease: Fever
 ```
-##Result
+**Result**
 Thus, the Python program to demonstrate Hierarchical Inheritance using the base class Details and derived classes Employee and Patient was executed successfully.
